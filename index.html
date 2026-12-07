@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fresher Job Feed</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main>
+      <header>
+        <h1>Fresher Job Feed</h1>
+        <p>
+          Browse fictional listings that accept zero or one year of experience.
+        </p>
+      </header>
+      <section class="filters" aria-label="Job filters">
+        <label
+          >Search roles<input
+            type="search"
+            id="query"
+            placeholder="e.g. Data Analyst"
+        /></label>
+        <label
+          >City<select id="city">
+            <option value="">All cities</option>
+          </select></label
+        >
+      </section>
+      <p id="status" role="status">Loading jobs…</p>
+      <section id="jobs" aria-label="Search results"></section>
+    </main>
+  </body>
+  <script src="feed.js" defer></script>
+</html>
